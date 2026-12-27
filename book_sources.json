@@ -1,0 +1,642 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26",
+  "sources": [
+    {
+      "domain": "novelarrow.com",
+      "name": "Novel Arrow",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "article[data-chapter-id] h2",
+        "article[data-chapter-id] h1",
+        "h1.chapter-title",
+        ".chapter-header h1",
+        "h1"
+      ],
+      "contentSelectors": [
+        "article[data-chapter-id]",
+        ".chapter-content",
+        "#chapter-content",
+        ".reading-content",
+        "article.chapter-body"
+      ],
+      "chapterListSelectors": [
+        ".classic-detail-main div[class*='grid'] a[href*='/chapter/']",
+        "div.grid a[href*='/chapter/']",
+        "a.group[href*='/chapter/']",
+        "a[href*='/chapter/']:not([href*='?restore=1'])",
+        ".chapter-list a",
+        "#chpagedlist a",
+        ".list-chapter a",
+        ".chapters a"
+      ],
+      "unwantedSelectors": [
+        ".ads",
+        ".advertisement",
+        ".nav-buttons",
+        ".share-buttons",
+        ".comments-area",
+        ".modern-detail-hero",
+        ".modern-detail-actions",
+        ".modern-detail-latest-card",
+        "header",
+        "footer",
+        ".site-header-shell",
+        "script",
+        "style",
+        "ins"
+      ],
+      "coverSelectors": [],
+      "nextChapterSelector": "a[aria-label='Next chapter'], a[title='Next chapter'], a[aria-label*='Next'], a[title*='Next'], a[data-next], [data-next-chapter] a, a:has(svg.lucide-chevron-right), a:has(svg.lucide-arrow-right), a:has(svg[class*='chevron-right']), a:has(svg[class*='arrow-right']), a[href*='/chapter/']:has(svg)",
+      "prevChapterSelector": "a[aria-label='Previous chapter'], a[title='Previous chapter'], a[aria-label*='Previous'], a[aria-label*='Prev'], a[title*='Previous'], a[title*='Prev'], a[data-prev], [data-prev-chapter] a, a:has(svg.lucide-chevron-left), a:has(svg.lucide-arrow-left), a:has(svg[class*='chevron-left']), a:has(svg[class*='arrow-left'])"
+    },
+    {
+      "domain": "novelfull.com",
+      "name": "Novel Full",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "h2 a.chr-title",
+        "h2 .chr-title",
+        "a.chr-title",
+        ".chr-text",
+        "h1"
+      ],
+      "contentSelectors": [
+        "#chr-content",
+        ".chr-c",
+        "#chapter-content"
+      ],
+      "chapterListSelectors": [
+        "#list-chapter .list-chapter li a",
+        ".list-chapter a",
+        "#list-chapter a"
+      ],
+      "unwantedSelectors": [
+        ".ads",
+        ".ads-holder",
+        ".ad",
+        "script",
+        "style",
+        "div[align='center']",
+        ".alert"
+      ],
+      "coverSelectors": []
+    },
+    {
+      "domain": "wuxiaworld.com",
+      "name": "WuxiaWorld",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "h4",
+        "h1.chapter-title",
+        "h1"
+      ],
+      "contentSelectors": [
+        ".chapter-content",
+        ".p-15",
+        "#chapter-content"
+      ],
+      "chapterListSelectors": [
+        ".chapter-item a",
+        ".chapter-list a"
+      ],
+      "unwantedSelectors": [
+        ".chapter-nav",
+        ".ad-container",
+        "script",
+        "style"
+      ],
+      "coverSelectors": []
+    },
+    {
+      "domain": "wuxiaworld.eu",
+      "name": "WuxiaWorld EU",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        ".mantine-Title-root",
+        "h1",
+        "h2",
+        "h4"
+      ],
+      "contentSelectors": [
+        ".mantine-1ekvxsp",
+        ".mantine-Spoiler-content",
+        ".chapter-content",
+        "#chapter-content"
+      ],
+      "chapterListSelectors": [
+        "a[href*='/chapter/']",
+        ".mantine-Tabs-panel a[href*='/chapter/']"
+      ],
+      "unwantedSelectors": [
+        ".mt-ad-link",
+        ".mt-ad",
+        ".mantine-Spoiler-control",
+        "script",
+        "style"
+      ],
+      "coverSelectors": []
+    },
+    {
+      "domain": "freewebnovel.com",
+      "name": "Free Web Novel",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "span.chapter",
+        ".top .chapter",
+        "#readerPageTitle",
+        ".reader-page-title",
+        "h1.chapter-title",
+        "h2.chapter-title",
+        ".tit h4",
+        ".txt h4",
+        ".m-read h4",
+        "h4.chapter-title",
+        "h4",
+        "h1.chapter",
+        "h2.chapter"
+      ],
+      "contentSelectors": [
+        "#article",
+        ".txt #article",
+        ".m-read #article",
+        ".m-read .txt",
+        ".article-content",
+        "#chapter-content",
+        ".reading-content"
+      ],
+      "chapterListSelectors": [
+        "#idData li a",
+        ".m-newest2 ul.ul-list5 li a",
+        "ul.ul-list5 li a",
+        "li a.con",
+        ".m-newest2 a.con",
+        ".m-newest2 a[href*='/novel/']",
+        "ul#idData a",
+        "#m-list-chapter a",
+        ".m-list-chapter a",
+        "#list-chapter a",
+        ".chapter-list a",
+        "li a[href*='/chapter-']",
+        "li a[href*='/chapter']",
+        "li a"
+      ],
+      "unwantedSelectors": [
+        ".ads",
+        ".advertisement",
+        ".ads-holder",
+        ".ad",
+        ".fnw-media-host",
+        ".slot-frame",
+        ".fnw-content-state",
+        ".reader-ad-skip",
+        ".comments-widget",
+        "#e-comments",
+        "#comments-section",
+        ".reader-settings-panel",
+        ".font-box",
+        "#readerPageTitle",
+        "#readerPageCounter",
+        "#readerPageNav",
+        ".reader-page-title",
+        ".reader-page-counter",
+        ".reader-page-nav",
+        ".chapter-start",
+        ".chapter-end",
+        ".ul-list7",
+        ".tips",
+        "script",
+        "style",
+        ".chapter-nav"
+      ],
+      "coverSelectors": [],
+      "nextChapterSelector": ".reader-next-item a, li.reader-next-item a, a:contains(Next Chapter)",
+      "prevChapterSelector": ".ul-list7 li.prev a, a:contains(Prev Chapter)"
+    },
+    {
+      "domain": "freewebnovel.net",
+      "name": "Free Web Novel",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "span.chapter",
+        ".top .chapter",
+        "#readerPageTitle",
+        ".reader-page-title",
+        "h1.chapter-title",
+        "h2.chapter-title",
+        ".tit h4",
+        ".txt h4",
+        ".m-read h4",
+        "h4.chapter-title",
+        "h4",
+        "h1.chapter",
+        "h2.chapter"
+      ],
+      "contentSelectors": [
+        "#article",
+        ".txt #article",
+        ".m-read #article",
+        ".m-read .txt",
+        ".article-content",
+        "#chapter-content",
+        ".reading-content"
+      ],
+      "chapterListSelectors": [
+        "#idData li a",
+        ".m-newest2 ul.ul-list5 li a",
+        "ul.ul-list5 li a",
+        "li a.con",
+        ".m-newest2 a.con",
+        ".m-newest2 a[href*='/novel/']",
+        "ul#idData a",
+        "#m-list-chapter a",
+        ".m-list-chapter a",
+        "#list-chapter a",
+        ".chapter-list a",
+        "li a[href*='/chapter-']",
+        "li a[href*='/chapter']",
+        "li a"
+      ],
+      "unwantedSelectors": [
+        ".ads",
+        ".advertisement",
+        ".ads-holder",
+        ".ad",
+        ".fnw-media-host",
+        ".slot-frame",
+        ".fnw-content-state",
+        ".reader-ad-skip",
+        ".comments-widget",
+        "#e-comments",
+        "#comments-section",
+        ".reader-settings-panel",
+        ".font-box",
+        "#readerPageTitle",
+        "#readerPageCounter",
+        "#readerPageNav",
+        ".reader-page-title",
+        ".reader-page-counter",
+        ".reader-page-nav",
+        ".chapter-start",
+        ".chapter-end",
+        ".ul-list7",
+        ".tips",
+        "script",
+        "style",
+        ".chapter-nav"
+      ],
+      "coverSelectors": [],
+      "nextChapterSelector": ".reader-next-item a, li.reader-next-item a, a:contains(Next Chapter)",
+      "prevChapterSelector": ".ul-list7 li.prev a, a:contains(Prev Chapter)"
+    },
+    {
+      "domain": "freewebnovel.top",
+      "name": "Free Web Novel",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "span.chapter",
+        ".top .chapter",
+        "#readerPageTitle",
+        ".reader-page-title",
+        "h1.chapter-title",
+        "h2.chapter-title",
+        ".tit h4",
+        ".txt h4",
+        ".m-read h4",
+        "h4.chapter-title",
+        "h4",
+        "h1.chapter",
+        "h2.chapter"
+      ],
+      "contentSelectors": [
+        "#article",
+        ".txt #article",
+        ".m-read #article",
+        ".m-read .txt",
+        ".article-content",
+        "#chapter-content",
+        ".reading-content"
+      ],
+      "chapterListSelectors": [
+        "#idData li a",
+        ".m-newest2 ul.ul-list5 li a",
+        "ul.ul-list5 li a",
+        "li a.con",
+        ".m-newest2 a.con",
+        ".m-newest2 a[href*='/novel/']",
+        "ul#idData a",
+        "#m-list-chapter a",
+        ".m-list-chapter a",
+        "#list-chapter a",
+        ".chapter-list a",
+        "li a[href*='/chapter-']",
+        "li a[href*='/chapter']",
+        "li a"
+      ],
+      "unwantedSelectors": [
+        ".ads",
+        ".advertisement",
+        ".ads-holder",
+        ".ad",
+        ".fnw-media-host",
+        ".slot-frame",
+        ".fnw-content-state",
+        ".reader-ad-skip",
+        ".comments-widget",
+        "#e-comments",
+        "#comments-section",
+        ".reader-settings-panel",
+        ".font-box",
+        "#readerPageTitle",
+        "#readerPageCounter",
+        "#readerPageNav",
+        ".reader-page-title",
+        ".reader-page-counter",
+        ".reader-page-nav",
+        ".chapter-start",
+        ".chapter-end",
+        ".ul-list7",
+        ".tips",
+        "script",
+        "style",
+        ".chapter-nav"
+      ],
+      "coverSelectors": [],
+      "nextChapterSelector": ".reader-next-item a, li.reader-next-item a, a:contains(Next Chapter)",
+      "prevChapterSelector": ".ul-list7 li.prev a, a:contains(Prev Chapter)"
+    },
+    {
+      "domain": "lightnovelpub.vip",
+      "name": "Light Novel Pub",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        ".chapter-title",
+        "h1.chr-title",
+        "h1"
+      ],
+      "contentSelectors": [
+        "#chapter-container",
+        ".chapter-content",
+        "#chr-content"
+      ],
+      "chapterListSelectors": [
+        ".chapter-list a",
+        "#list-chapter a",
+        ".chap-list a"
+      ],
+      "unwantedSelectors": [
+        ".ads",
+        ".ads-holder",
+        "script",
+        "style",
+        ".pub-ad"
+      ],
+      "coverSelectors": []
+    },
+    {
+      "domain": "royalroad.com",
+      "name": "Royal Road",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "h1.font-white",
+        ".fiction-title",
+        "h1"
+      ],
+      "contentSelectors": [
+        ".chapter-inner",
+        ".chapter-content"
+      ],
+      "chapterListSelectors": [
+        "#chapters tr[data-url] td:first-child a",
+        "#chapters a"
+      ],
+      "unwantedSelectors": [
+        ".portlet-title",
+        ".author-note-portlet",
+        "script",
+        "style"
+      ],
+      "coverSelectors": []
+    },
+    {
+      "domain": "ranobes.top",
+      "name": "Ranobes",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "h1.title",
+        ".chapter-title",
+        "h1"
+      ],
+      "contentSelectors": [
+        "#arrticle",
+        ".text",
+        "#chapter-content"
+      ],
+      "chapterListSelectors": [
+        ".chapters-scroll a",
+        "#fs-chapters a",
+        ".chapter-list a"
+      ],
+      "unwantedSelectors": [
+        ".ad-holder",
+        ".r-banner",
+        "script",
+        "style"
+      ],
+      "coverSelectors": []
+    },
+    {
+      "domain": "boxnovel.com",
+      "name": "Box Novel",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "h1.entry-title",
+        "h1"
+      ],
+      "contentSelectors": [
+        ".entry-content .text-left",
+        ".reading-content",
+        ".text-left"
+      ],
+      "chapterListSelectors": [
+        ".main.version-chap li.wp-manga-chapter a",
+        ".wp-manga-chapter a"
+      ],
+      "unwantedSelectors": [
+        ".ads",
+        ".c-ads",
+        "script",
+        "style"
+      ],
+      "coverSelectors": []
+    },
+    {
+      "domain": "readlightnovel.me",
+      "name": "Read Light Novel",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        ".chapter-title",
+        "h1"
+      ],
+      "contentSelectors": [
+        ".chapter-content3",
+        ".desc",
+        "#chapter-content"
+      ],
+      "chapterListSelectors": [
+        ".chapter-chs a",
+        ".list-chapter a"
+      ],
+      "unwantedSelectors": [
+        ".hidden",
+        ".ads",
+        "script",
+        "style"
+      ],
+      "coverSelectors": []
+    },
+    {
+      "domain": "readnovelmtl.com",
+      "name": "ReadNovelMTL",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "h1",
+        "h2.chapter-title",
+        ".chapter-title",
+        "h2",
+        "title"
+      ],
+      "contentSelectors": [
+        ".chapter-content",
+        "#chapter-content",
+        ".reading-content",
+        "article.chapter-body",
+        "article",
+        ".card-body",
+        "#content"
+      ],
+      "chapterListSelectors": [
+        "#chapter-chunk a[href*='/chapter/']",
+        "#chapter-chunk table a",
+        ".accordion a[href*='/chapter/']",
+        "table a[href*='/chapter/']"
+      ],
+      "unwantedSelectors": [
+        ".navbar",
+        "#breadcrumb",
+        ".breadcrumb",
+        ".alert",
+        ".shareon",
+        ".accordion-header",
+        ".accordion-button",
+        ".btn",
+        "footer",
+        "nav",
+        "script",
+        "style",
+        "ins"
+      ],
+      "coverSelectors": [],
+      "nextChapterSelector": "a:has(i.fa-arrow-right), a:has(i.fa-chevron-right), a[rel='next'], a:contains(Next), a:contains(Next Chapter)",
+      "prevChapterSelector": "a:has(i.fa-arrow-left), a:has(i.fa-chevron-left), a[rel='prev'], a:contains(Prev), a:contains(Previous Chapter)"
+    },
+    {
+      "domain": "fanmtl.com",
+      "name": "FanMTL",
+      "engineType": "HTTP_FAST",
+      "renderDelayMs": 0,
+      "reverseChapterOrder": false,
+      "maxTocPages": 30,
+      "titleSelectors": [
+        "header.chapter-header h2",
+        ".titles h2",
+        "h2.chapter-title",
+        ".chapter-title",
+        "h2",
+        "h1.chapter-title",
+        "h1:not(:has(a[href*='/novel/']))",
+        "title"
+      ],
+      "contentSelectors": [
+        ".chapter-content",
+        "#chapter-content",
+        "article#chapter-article",
+        ".reading-content",
+        "#content",
+        "article",
+        ".entry-content",
+        ".post-content"
+      ],
+      "chapterListSelectors": [
+        ".chapter-list a",
+        "#chpagedlist a",
+        ".list-chapter a",
+        "a[href*='/novel/'][href*='_']"
+      ],
+      "unwantedSelectors": [
+        ".ads",
+        ".advertisement",
+        ".nav-buttons",
+        ".share-buttons",
+        ".comments-area",
+        ".related",
+        ".recommends",
+        "header",
+        "footer",
+        "script",
+        "style",
+        ".chapternav",
+        ".control-action",
+        "aside",
+        ".sidebar-wrapper",
+        ".head-stick-offset",
+        "div[align='center']",
+        "[class*='TPuhiHlg']",
+        "[id^='pf-']",
+        "[class^='pf-']"
+      ],
+      "coverSelectors": [],
+      "nextChapterSelector": "a.nextchap, a.chnav.next, a[class*='nextchap'], a#nextchapterbtn, a:contains(Next), a[rel='next']",
+      "prevChapterSelector": "a.prevchap, a.chnav.prev, a[class*='prevchap'], a#prevchapterbtn, a:contains(Prev), a[rel='prev']"
+    }
+  ]
+}
